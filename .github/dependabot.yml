@@ -16,7 +16,7 @@ multi-ecosystem-groups:
       prefix: chore(deps)
 
 updates:
-  - package-ecosystem: npm
+  - package-ecosystem: bun
     directory: /
     patterns: ["*"]
     multi-ecosystem-group: dependencies
