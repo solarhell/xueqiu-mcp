@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "crawler-xueqiu",
+      "name": "xueqiu-mcp",
       "dependencies": {
         "@hono/node-server": "^2.0.4",
         "@modelcontextprotocol/sdk": "^1.29.0",
