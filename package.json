@@ -40,6 +40,6 @@
 	"dependencies": {
 		"@hono/node-server": "^2.0.4",
 		"@modelcontextprotocol/sdk": "^1.29.0",
-		"hono": "^4.12.23"
+		"hono": "^5.0.0"
 	}
 }
